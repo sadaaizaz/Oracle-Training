@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Interest</title>
+  </head>
+  <body>
+    <script>
+      function calculateSimpleInterest(principal, rate, time) {
+        return (principal * rate * time) / 100;
+      }
+      var principal = prompt("Enter the principal amount: ");
+      var rate = prompt("Enter the rate of interest: ");
+      var time = prompt("Enter the time in years: ");
+      var simpleInterest = calculateSimpleInterest(principal, rate, time);
+      document.write("The simple interest is: " + simpleInterest);
+    </script>
+  </body>
+</html>
