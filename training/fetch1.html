@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch API</title>
+  </head>
+
+  <body>
+    <div id="id"></div>
+
+    <script>
+      fetch("https://jsonplaceholder.typicode.com/users")
+        .then((result) => result.json())
+        .then((data) => {
+          console.log(data);
+
+          document.getElementById("id").innerHTML = JSON.stringify(data);
+        })
+        .catch((error) => {
+          console.log(error);
+        });
+      async function userData() {
+        var res = await fetch("https://jsonplaceholder.typicode.com/users");
+        var data = res.json();
+        console.log(JSON.stringify(res));
+      }
+      userData();
+    </script>
+  </body>
+</html>

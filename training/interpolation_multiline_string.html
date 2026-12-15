@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var name = "ram kumar";
+      var id = 878778;
+      var salary = 200000.656565;
+      var sal = 12.656565;
+      console.log(
+        "id is " + id + "\nname is " + name + "\nsalary is " + salary,
+      );
+      document.write(
+        "id is " + id + "<br>name is " + name + "<br>salary is " + salary,
+      );
+      document.write(
+        "<br>id is " +
+          id +
+          "<br>name is " +
+          name +
+          "<br>salary is " +
+          salary.toFixed(2),
+      );
+      document.write("<p>using interpolation with quote operator<p>");
+      document.write(
+        `<br>id is ${id}
+      name is ${name}
+      salary is ${sal.toPrecision(4)}`,
+      );
+
+      //multiline string support
+      var str = `id is ${id}<br>
+      name is ${name}<br>
+      salary is ${salary}<br>}`;
+      document.write("<p>" + str + "</p>");
+      var myc_progr = `
+            #include&lt;stdio.h&gt
+            int main()
+            {
+                printf("hello world");
+                return 0;
+            }`;
+      document.write("<pre>" + myc_progr + "</pre>");
+    </script>
+  </body>
+</html>

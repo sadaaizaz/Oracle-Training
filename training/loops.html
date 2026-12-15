@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let arr = [];
+      for (var i = 0; i < 10; i++) {
+        arr.push(prompt("Enter a number: "));
+      }
+      var min = Math.min(...arr);
+      var max = Math.max(...arr);
+      document.write("Minimum number is: " + min + "<br>");
+      document.write("Maximum number is: " + max);
+    </script>
+  </body>
+</html>
