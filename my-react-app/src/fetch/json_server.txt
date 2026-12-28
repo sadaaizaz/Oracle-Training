@@ -1,0 +1,19 @@
+npm i json-server
+db.json in root
+{
+    "students": [
+        {
+            "roll": 100001,
+            "name": "smita verma",
+            "subject":"english"
+        },
+        {
+            "roll": 10002,
+            "name": "geeta verma",
+            "subject":"math"
+        }
+    ]
+}
+npx json-server db.json
+start with port 3000
+http://localhost:3000/students

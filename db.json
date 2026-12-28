@@ -1,0 +1,14 @@
+{
+  "students": [
+    {
+      "roll": 100001,
+      "name": "smita verma",
+      "subject": "english"
+    },
+    {
+      "roll": 100002,
+      "name": "geeta verma",
+      "subject": "math"
+    }
+  ]
+}
